@@ -1,4 +1,4 @@
-# functional MRI
+# Useful datasets to begin with:
 ##  single-session
 ###  [ds001](https://github.com/INCF/BIDS-examples/tree/master/ds001) (in-plane T2, events, T1w, BOLD)
 ###  [ds002](https://github.com/INCF/BIDS-examples/tree/master/ds002) (multiple tasks, in-plane T2, events, T1w, BOLD)
