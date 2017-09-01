@@ -1,12 +1,11 @@
-# Metadata formats
 Metadata are stored in .json and .tsv files. There are several ways to read and write these files.
 
-## Reading and writing json files
+# Reading and writing .json files
 
-### Online
+## Online
 Go to http://jsoneditoronline.org/
 
-### Matlab
+## Matlab
 Download a jsonread and write toolbox, an example of this is:
 https://github.com/gllmflndn/JSONio
 
@@ -39,6 +38,11 @@ https://github.com/gllmflndn/JSONio
     jsonwrite(loc_json_name,loc_json,json_options)
 ```
 
+# Reading and writing .tsv files
 
+## Matlab
+* Reading a .tsv file:
 
-
+```matlab
+    readtable([filename],'FileType','text','Delimiter','\t','TreatAsEmpty',{'N/A','n/a'});
+```
