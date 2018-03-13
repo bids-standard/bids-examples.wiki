@@ -1,5 +1,3 @@
-# **MEG-BIDS** Examples
-
 ## **ds000117**: MEG visual task
 A multi-subject, multi-modal human neuroimaging dataset of 19 subjects on a MEG visual task (Wakeman & Henson, 2015). 
 
