@@ -2,7 +2,7 @@
 A multi-subject, multi-modal human neuroimaging dataset of 19 subjects on a MEG visual task (Wakeman & Henson, 2015). 
 
 ## **ds000246**: Brainstorm Auditory 
-Auditory dataset used for Brainstorm’s general online tutorial (Tadel et al. 2011) (released in Public Domain; includes defaced anatomical T1 of participant). To download Brainstorm : http://neuroimage.usc.edu/bst/register.php 
+Auditory dataset used for Brainstorm’s general online tutorial (Tadel et al. 2011) (released in Public Domain; includes defaced anatomical T1 of participant). 
 
 ## **ds000247**: OMEGA Resting-State Sample 
 Five minutes, eyes-open, resting-state MEG data from 5 subjects. This is a sample from The Open MEG Archive (OMEGA, Niso et al. Neuroimage, 2016).  (released in Public Domain; includes anatomical T1 of participants).
