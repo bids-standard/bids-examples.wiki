@@ -1,7 +1,11 @@
-# single-session
+# eeg_rishikesh: Mind Wandering Experiment
 
 [eeg_rishikesh](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_rishikesh)
 
-# Examples for multi-file EEG formats
+# eeg_sleep: Sleep EEG
 
-[embla system](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_EMBLA_example/4e6a063b-683b-4843-b39d-56d051a6f861)
+[eeg_sleep](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_sleep)
+
+# ds000117_eeg_only: Multimodal (fMRI, MEG, EEG) stripped down to EEG with MRI anatomical scan and electrode coordinates
+
+[ds000117_eeg_only](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/ds000117_eeg_only)
