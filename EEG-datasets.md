@@ -1,15 +1,14 @@
-#### eeg_rishikesh: Mind Wandering Experiment
+## [**eeg_rishikesh**: Mind Wandering Experiment](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_rishikesh)
+EEG data in Biosemi `.bdf` format
 
-[eeg_rishikesh](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_rishikesh)
 
-#### eeg_sleep: Sleep EEG
+## [**eeg_sleep**: Sleep EEG](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_sleep)
+Sleep EEG data in European Data Format `.edf`
 
-[eeg_sleep](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_sleep)
 
-#### eeg_ds000117: Multimodal (fMRI, MEG, EEG) stripped down to EEG with MRI anatomical scan and electrode coordinates
+## [**eeg_ds000117**: Multimodal (fMRI, MEG, EEG) stripped down to EEG with MRI anatomical scan and electrode coordinates](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_ds000117)
+See also the complete dataset [here](https://github.com/INCF/BIDS-examples/tree/master/ds000117)
 
-[eeg_ds000117](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_ds000117)
 
-#### eeg_matchingpennies: Offline data of BCI experiment decoding left vs. right hand movement
-
-[eeg_matchingpennies](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_matchingpennies)
+## [**eeg_matchingpennies**: Imaginary Movements](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_matchingpennies)
+Offline data of BCI experiment decoding left vs. right hand movement. See [Matching Pennies: A Brain Computer Interface Implementation Dataset](https://osf.io/cj2dr/) for more information
