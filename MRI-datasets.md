@@ -1,4 +1,3 @@
-# Useful datasets to begin with:
 ##  single-session
 
 ###  [ds003](https://github.com/INCF/BIDS-examples/tree/master/ds003) (single task, single run, in-plane T2, events, T1w, BOLD)
