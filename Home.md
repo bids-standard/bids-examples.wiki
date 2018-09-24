@@ -1,5 +1,5 @@
 Welcome to the BIDS-examples wiki!
 
-Neuroimaging experiments result in complicated data that can be arranged in many different ways. So far there is no consensus how to organize and share data obtained in neuroimaging experiments. Even two researchers working in the same lab can opt to arrange their data in a different way. Lack of consensus (or a standard) leads to misunderstandings and time wasted on rearranging data or rewriting scripts expecting certain structure. Here we describe a simple and easy to adopt way of organizing neuroimaging and behavioral data. By using this standard you will benefit in the following ways.
-
 In this pages, we list datasets per type of studies. Each dataset is a user case allowing to learn to structure your data, the description provided concentrated therefore on data type and design.
+
+For more information about the Brain Imaging Data Structure (BIDS), visit http://bids.neuroimaging.io/
