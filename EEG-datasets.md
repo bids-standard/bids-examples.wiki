@@ -10,5 +10,5 @@ Sleep EEG data in European Data Format `.edf`
 See also the complete dataset [here](https://github.com/INCF/BIDS-examples/tree/master/ds000117)
 
 
-## [**eeg_matchingpennies**: Imaginary Movements](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_matchingpennies)
+## [**eeg_matchingpennies**: Left/Right Hand Movements](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_matchingpennies)
 Offline data of BCI experiment decoding left vs. right hand movement. See [Matching Pennies: A Brain Computer Interface Implementation Dataset](https://osf.io/cj2dr/) for more information
