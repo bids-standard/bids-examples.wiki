@@ -12,3 +12,6 @@ See also the complete dataset [here](https://github.com/INCF/BIDS-examples/tree/
 
 ## [**eeg_matchingpennies**: Left/Right Hand Movements](https://github.com/INCF/BIDS-examples/tree/bep006_eeg/eeg_matchingpennies)
 Offline data of BCI experiment decoding left vs. right hand movement. See [Matching Pennies: A Brain Computer Interface Implementation Dataset](https://osf.io/cj2dr/) for more information
+
+## [**eeg_rest_fmri**: EEG/fMRI](https://github.com/bids-standard/bids-examples/tree/bep006_eeg/eeg_rest_fmri)
+Resting state with simultaneous fMRI
