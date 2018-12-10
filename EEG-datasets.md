@@ -15,3 +15,5 @@ Offline data of BCI experiment decoding left vs. right hand movement. See [Match
 
 ## [**eeg_rest_fmri**: EEG/fMRI](https://github.com/bids-standard/bids-examples/tree/bep006_eeg/eeg_rest_fmri)
 Resting state with simultaneous fMRI
+
+## [**eeg_cbm**: Rest EEG](https://github.com/bids-standard/bids-examples/tree/bep006_eeg/eeg_cbm)
